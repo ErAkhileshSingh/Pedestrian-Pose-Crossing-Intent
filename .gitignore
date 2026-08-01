@@ -1,0 +1,34 @@
+# Large Model Weights (>50MB)
+**/best (4).pt
+*.pt.scalers.pkl
+
+# Results and Video Output Directories
+results/
+runs/
+outputs/
+*.mp4
+*.avi
+*.mov
+*.mkv
+
+# Python Cache & Environment
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+env/
+ENV/
+
+# IDE & Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Temporary Logs
+.commit-log.txt
+*.log
